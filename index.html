@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Сандуғаш • 50 лет — Приглашение</title>
+  <meta name="description" content="Приглашение на юбилей Сандуғаш (50 лет): 11 октября 2025, 17:00, Семей, ресторан Арлан. RU/KZ, таймер, RSVP, 2ГИС карта, музыка." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0f0f14;
+      --bg-soft: #15151d;
+      --card: #e0d4d4;
+      --ink: #141414;
+      --muted: #6c7480;
+      --brand: #d56a4e;
+      --brand-2: #ffd7c7;
+      --brand-3: #f3b29f;
+      --ring: rgba(213,106,78,.35);
+      --glow: 0 0 0 4px rgba(213,106,78,.25);
+      --shadow-lg: 0 25px 70px rgba(0,0,0,.35);
+      --shadow: 0 12px 32px rgba(0,0,0,.2);
+      --radius: 22px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      color:#fff; background:
+        radial-gradient(1200px 600px at 80% -10%, rgba(213,106,78,.18), transparent),
+        radial-gradient(900px 600px at -10% 120%, rgba(243,178,159,.15), transparent),
+        var(--bg);
+      -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+    }
+    a{color:var(--brand-3); text-decoration:none}
+    img,video{max-width:100%; display:block}
+    .btn{display:inline-flex; align-items:center; gap:.6rem; border-radius:999px; padding:12px 18px; font-weight:700; cursor:pointer; transition:.25s ease}
+    .btn-primary{background:var(--brand); color:#fff; border:1px solid var(--brand); box-shadow:0 10px 30px rgba(213,106,78,.28)}
+    .btn-primary:hover{filter:brightness(1.04); transform:translateY(-1px)}
+    .btn-ghost{background:rgba(255,255,255,.06); color:#fff; border:1px solid rgba(255,255,255,.12)}
+    .cover{position:fixed; inset:0; z-index:60; display:grid; place-items:center; transition:opacity .6s ease, visibility .6s ease}
+    .cover.hidden{opacity:0; visibility:hidden}
+    .cover-bg{position:absolute; inset:0; background:
+      linear-gradient(180deg, rgba(0,0,0,.5), rgba(0,0,0,.4) 40%, rgba(0,0,0,.2)),
+      url('D:\eveng\mom.jpg');
+      background-size:cover; background-position:center; filter:saturate(1.05) contrast(1.02)}
+    .cover-card{position:relative; width:min(760px,92vw); padding:40px 26px; backdrop-filter: blur(10px); border-radius:20px;
+      background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22); color:#fff; text-align:center; box-shadow:var(--shadow-lg)}
+    .cover h1{font-family:'Playfair Display', serif; font-size:clamp(34px,5.6vw,62px); margin:6px 0 6px}
+    .eyebrow{display:inline-block; padding:6px 12px; border-radius:999px; border:1px solid rgba(255,255,255,.45); font-size:14px}
+    header.hero{position:relative; min-height:92vh; display:grid; place-items:center; overflow:hidden; border-bottom-left-radius: clamp(28px,4vw,42px); border-bottom-right-radius: clamp(28px,4vw,42px); box-shadow:var(--shadow-lg)}
+    .media-bg{position:absolute; inset:0; z-index:-1}
+    .media-bg video{width:100%; height:100%; object-fit:cover; filter:contrast(1.08) saturate(1.08) brightness(.82)}
+    .media-overlay{position:absolute; inset:0; background:radial-gradient(1200px 600px at 80% -10%, rgba(213,106,78,.25), transparent), linear-gradient(180deg, rgba(0,0,0,.45), rgba(0,0,0,.2) 40%, rgba(0,0,0,0)); z-index:0}
+    .hero-inner{position:relative; z-index:1; text-align:center; padding:72px 16px 32px}
+    .title{font-family:'Playfair Display', serif; font-weight:600; line-height:1.1; margin:16px 0 10px; font-size:clamp(36px,6.8vw,84px)}
+    .subtitle{opacity:.95; font-size:clamp(16px,2.4vw,20px)}
+    .grid{display:grid; gap:18px}
+    .container{width:min(1100px,92vw); margin:0 auto}
+    section{padding:64px 0}
+    .card{background:var(--card); color:var(--ink); border:1px solid #eee; border-radius:var(--radius); box-shadow:var(--shadow); padding:26px}
+    /* Заголовки карточек и метки — чёрные (как просили) */ 
+    .card h3, .detail-item strong, [data-i="dt-when"], [data-i="dt-where"], [data-i="dt-dress"], [data-i="dt-contacts"] { color: #000000; }
+    [data-i="val-when"],
+    [data-i="val-where"],    
+    [data-i="val-dress"],
+    [data-i="dt-contacts"] {
+    color: #000 !important;}
+    .muted{color:var(--muted)}
+    .details{grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); align-items:stretch}
+    .detail-item{padding:22px; border-radius:18px; background:#fff; border:1px solid #eee}
+    .detail-item strong{display:block; font-size:12px; color:#000; text-transform:uppercase; letter-spacing:.12em; margin-bottom:8px}
+    .detail-item div{font-size:18px}
+    .countdown{display:flex; gap:14px; justify-content:center; flex-wrap:wrap}
+    .time{min-width:88px; padding:14px 12px; background:#fff; border:1px solid #eee; border-radius:16px; text-align:center; box-shadow:var(--shadow)}
+    .time .num{font-size:28px; font-weight:800; color:#111}
+    .time .lbl{font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.12em}
+    .gallery{display:grid; grid-template-columns: repeat(12, 1fr); gap:10px}
+    .gallery img{width:100%; height:100%; object-fit:cover; border-radius:14px}
+    .gallery .g1{grid-column: span 7}
+    .gallery .g2{grid-column: span 5}
+    .gallery .g3{grid-column: span 5}
+    .gallery .g4{grid-column: span 7}
+    @media (max-width: 720px){ .gallery{grid-template-columns: repeat(6,1fr)} .gallery .g1,.gallery .g2,.gallery .g3,.gallery .g4{grid-column: span 6} }
+    form{display:grid; gap:14px}
+    .field{display:grid; gap:8px}
+    label{font-weight:700; color:#111}
+    input, select, textarea{padding:14px 12px; border-radius:12px; border:1px solid #e5e7eb; background:#fff; font:inherit; outline:none; box-shadow:0 1px 0 rgba(0,0,0,.02)}
+    input:focus, select:focus, textarea:focus{border-color:var(--brand); box-shadow:var(--glow)}
+    .map-wrap{height:360px; border-radius:18px; overflow:hidden; border:1px solid #eee; position:relative; background:#f2f2f2}
+    .map-overlay-link{position:absolute; inset:0; z-index:3}
+    .reveal{opacity:0; transform:translateY(16px); transition: all .7s ease}
+    .reveal.show{opacity:1; transform:none}
+    footer{padding:40px 0 80px; text-align:center; color:#c5cbd3}
+    .music{position:fixed; right:16px; bottom:16px; z-index:70; background:#fff; color:#111; border:1px solid #eee; border-radius:999px; box-shadow:var(--shadow); display:flex; align-items:center; gap:10px; padding:10px 14px; font-weight:700}
+    .music button{background:transparent; border:none; cursor:pointer}
+    .lang-switch{position:fixed; top:16px; right:16px; z-index:75; display:flex; gap:8px}
+    .chip{padding:8px 12px; border-radius:999px; border:1px solid rgba(255,255,255,.22); background:rgba(255,255,255,.06); color:#fff; font-weight:700; cursor:pointer}
+    .chip.active{background:#fff; color:#111; border-color:#fff}
+    @keyframes floatUp{from{opacity:0; transform:translateY(12px)} to{opacity:1; transform:translateY(0)}}
+  </style>
+</head>
+<body>
+  <!-- Переключатель языка -->
+  <div class="lang-switch" role="tablist" aria-label="Выбор языка">
+    <button class="chip" id="chip-ru" role="tab" aria-selected="true">RU</button>
+    <button class="chip" id="chip-kz" role="tab" aria-selected="false">KZ</button>
+  </div>
+
+  <!-- Обложка -->
+  <div class="cover" id="cover" aria-hidden="false">
+    <div class="cover-bg" aria-hidden="true"></div>
+    <div class="cover-card">
+      <div class="eyebrow" data-i="cover-eyebrow">Тёплое приглашение</div>
+      <h1 data-i="cover-title">Сандуғаш — 50 лет</h1>
+      <p data-i="cover-sub">11 октября 2025 • Семей • «Арлан»</p>
+      <button class="btn btn-primary" id="openBtn" aria-label="Открыть приглашение" data-i="btn-open">Открыть приглашение</button>
+    </div>
+  </div>
+
+  <!-- Музыка -->
+  <div class="music" aria-live="polite">
+    <span id="musicStatus" data-i="music-off">Музыка: выкл</span>
+    <button id="musicToggle" type="button" aria-label="Воспроизвести">▶</button>
+  </div>
+  <audio id="bgm" loop preload="auto">
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Герой -->
+  <header class="hero">
+    <div class="media-bg" aria-hidden="true">
+      <video playsinline muted autoplay loop poster="mom1.jpg">
+        <source src="mom1.jpg" type="video/mp4">
+      </video>
+      <div class="media-overlay"></div>
+    </div>
+    <div class="hero-inner">
+      <span class="eyebrow" data-i="hero-eyebrow">Вы приглашены</span>
+      <h1 class="title" data-i="hero-title">Празднуем вместе</h1>
+      <p class="subtitle" data-i="hero-sub">11 октября 2025 • 17:00 • Семей</p>
+      <div style="height:16px"></div>
+      <div class="countdown" id="countdown" aria-live="polite"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Детали события -->
+    <section class="container reveal">
+      <div class="grid details">
+        <div class="detail-item">
+          <strong data-i="dt-when">Дата и время</strong>
+          <div data-i="val-when"> 11 октября 2025, 17:00</div>
+        </div>
+        <div class="detail-item">
+          <strong data-i="dt-where">Локация</strong>
+          <div data-i="val-where">Ресторан «Арлан», Семей</div>
+        </div>
+        <div class="detail-item">
+          <strong data-i="dt-dress">Дресс-код</strong>
+          <div data-i="val-dress">Отсутствует</div>
+        </div>
+        <div class="detail-item">
+          <strong data-i="dt-contacts">Контакты</strong>
+          <div>
+            <a id="telLink" href="tel:+77758335524">+7 775 833 55 24</a>
+            • <a id="waQuick" href="https://wa.me/77758335524" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Обращение + Галерея -->
+    <section class="container reveal">
+      <div class="grid" style="grid-template-columns: 1.1fr .9fr; gap:18px">
+        <div class="card">
+          <h3 data-i="dear-title">Дорогие гости</h3>
+          <p class="muted" data-i="dear-text-1">С радостью приглашаем вас разделить с нами важный день. Будем благодарны за ваше присутствие и улыбки. Ниже — детали события, таймер и форма для ответа.</p>
+          <p class="muted" data-i="dear-text-2">Пожалуйста, подтвердите участие — это поможет нам всё подготовить идеально.</p>
+        </div>
+        <div class="card">
+          <div class="gallery" aria-label="Галерея">
+            <img class="g1" src="mom1.jpg" alt="Фото 1"/>
+            <img class="g2" src="mom2.jpg" alt="Фото 2"/>
+            <img class="g3" src="mom3.jpg" alt="Фото 3"/>
+            <img class="g4" src="mom.jpg" alt="Фото 4"/>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Карта 2ГИС (интерактивная + кликабельная ссылка) -->
+    <section class="container reveal">
+      <div class="card">
+        <h3 data-i="map-title">Как добраться</h3>
+        <p class="muted" data-i="map-sub">Нажмите на карту, чтобы открыть маршрут в 2ГИС.</p>
+        <div class="map-wrap" aria-hidden="false">
+          <!-- Ссылка, которую можно копировать / отправлять гостям -->
+          <a class="map-overlay-link" href="https://2gis.kz/semej/firm/70000001051603729" target="_blank" rel="noopener" aria-label="Открыть в 2ГИС"></a>
+          <!-- Попытка встроить 2GIS; если встраивание блокируется, ссылка всё равно откроет 2GIS -->
+          <iframe title="Карта 2ГИС" width="100%" height="100%" frameborder="0" style="border:0" loading="lazy" allowfullscreen
+            src="https://widgets.2gis.com/widget?type=firmsonmap&options[city]=semej&options[firm]=70000001051603729&width=100%25&height=360&zoom=16">
+          </iframe>
+        </div>
+        <p style="margin-top:10px; font-size:0.9rem; color:var(--muted)">Публичная ссылка на 2ГИС: <a href="https://2gis.kz/semej/firm/70000001051603729" target="_blank" rel="noopener">https://2gis.kz/semej/firm/70000001051603729</a></p>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="container reveal" id="rsvp">
+      <div class="card">
+        <h3 data-i="rsvp-title">RSVP — подтвердите участие</h3>
+        <p class="muted" data-i="rsvp-sub">Пожалуйста, заполните форму. После отправки вы увидите подтверждение и сможете написать в WhatsApp.</p>
+        <form id="rsvpForm" novalidate>
+          <div class="field">
+            <label for="name" data-i="lbl-name">Имя и фамилия *</label>
+            <input id="name" name="name" required placeholder="Ваше имя" />
+          </div>
+          <div class="field">
+            <label for="presence" data-i="lbl-pres">Присутствие *</label>
+            <select id="presence" name="presence" required>
+              <option value="" data-i="opt-choose">Выберите вариант</option>
+              <option value="Да" data-i="opt-yes">Да, буду</option>
+              <option value="Нет" data-i="opt-no">К сожалению, не смогу</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="phone" data-i="lbl-phone">Телефон</label>
+            <input id="phone" name="phone" inputmode="tel" placeholder="+7…" />
+          </div>
+          <div class="actions" style="margin-top:12px;">
+            <button class="btn btn-primary" type="submit" data-i="btn-send">Отправить ответ</button>
+            <a class="btn btn-ghost" id="waLink" target="_blank" rel="noopener" href="#" data-i="btn-wa">Написать в WhatsApp</a>
+          </div>
+          <div id="formStatus" class="muted" role="status" aria-live="polite" style="margin-top:12px"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span data-i="made">Сделано с любовью • © 2025</span>
+  </footer>
+
+  <script>
+    // Тексты RU/KZ
+    const T = {
+      ru: { /* ...полный набор ключей ниже... */ },
+      kz: { /* ...полный набор ключей ниже... */ }
+    };
+
+    // Полные тексты (дублирую те же, что в шаблоне выше) — для корректной работы applyLang
+    T.ru = {
+      'cover-eyebrow':'Тёплое приглашение','cover-title':'Сандуғаш — 50 лет','cover-sub':'11 октября 2025 • Семей • «Арлан»',
+      'btn-open':'Открыть приглашение','music-off':'Музыка: выкл','music-on':'Музыка: вкл',
+      'hero-eyebrow':'Вы приглашены','hero-title':'Празднуем вместе','hero-sub':'11 октября 2025 • 17:00 • Семей',
+      'dt-when':'Дата и время','val-when':'11 октября 2025, 17:00','dt-where':'Локация','val-where':'Ресторан «Арлан», Семей',
+      'dt-dress':'Дресс-код','val-dress':'Отсутствует','dt-contacts':'Контакты',
+      'dear-title':'Дорогие гости','dear-text-1':'С радостью приглашаем вас разделить с нами важный день. Будем благодарны за ваше присутствие и улыбки. Ниже — детали события, таймер и форма для ответа.',
+      'dear-text-2':'Пожалуйста, подтвердите участие — это поможет нам всё подготовить идеально.','map-title':'Как добраться','map-sub':'Нажмите на карту, чтобы открыть маршрут в 2ГИС.',
+      'rsvp-title':'RSVP — подтвердите участие','rsvp-sub':'Пожалуйста, заполните форму. После отправки вы увидите подтверждение и сможете написать в WhatsApp.',
+      'lbl-name':'Имя и фамилия *','lbl-pres':'Присутствие *','lbl-phone':'Телефон',
+      'opt-choose':'Выберите вариант','opt-yes':'Да, буду','opt-no':'К сожалению, не смогу',
+      'btn-send':'Отправить ответ','btn-wa':'Написать в WhatsApp','made':'Сделано с любовью • © 2025'
+    };
+    T.kz = {
+      'cover-eyebrow':'Жылы шақыру','cover-title':'Сандуғаш — 50 жас','cover-sub':'2025 ж. 11 қазан • Семей • «Арлан»',
+      'btn-open':'Шақыруды ашу','music-off':'Әуен: өшірулі','music-on':'Әуен: қосулы',
+      'hero-eyebrow':'Сіз шақырылдыңыз','hero-title':'Бірге атап өтеміз','hero-sub':'2025 ж. 11 қазан • 17:00 • Семей',
+      'dt-when':'Күні мен уақыты','val-when':'2025 ж. 11 қазан, 17:00','dt-where':'Өтетін орны','val-where':'«Арлан» мейрамханасы, Семей',
+      'dt-dress':'Дресс-код','val-dress':'Жоқ','dt-contacts':'Байланыс',
+      'dear-title':'Құрметті қонақтар','dear-text-1':'Біз үшін маңызды күнді бірге атап өтуге шақырамыз. Төменде іс-шараның бөлшектері, таймер және жауап Формасы бар.',
+      'dear-text-2':'Қатысатыныңызды растауыңызды сұраймыз — дайындыққа көмектеседі.','map-title':'Қалай жетуге болады','map-sub':'Картаны басып, 2ГИС-та маршрутты ашыңыз.',
+      'rsvp-title':'RSVP — қатысатыңызды растаңыз','rsvp-sub':'Өтінеміз, форманы толтырыңыз. Жіберген соң растау шығады және WhatsApp-қа жаза аласыз.',
+      'lbl-name':'Атыңыз, тегі *','lbl-pres':'Қатысу *','lbl-phone':'Телефон',
+      'opt-choose':'Таңдаңыз','opt-yes':'Иә, келемін','opt-no':'Өкінішке орай, келе алмаймын',
+      'btn-send':'Жауапты жіберу','btn-wa':'WhatsApp-қа жазу','made':'Махаббатпен жасалды • © 2025'
+    };
+
+    // Элементы языка
+    const chips = { ru: document.getElementById('chip-ru'), kz: document.getElementById('chip-kz') };
+    let lang = localStorage.getItem('lang') || 'ru';
+
+    function applyLang(l){
+      lang = l; localStorage.setItem('lang', l);
+      document.querySelectorAll('[data-i]').forEach(el=>{
+        const key = el.getAttribute('data-i');
+        const txt = (l==='kz' ? T.kz[key] : T.ru[key]);
+        if(typeof txt !== 'undefined') el.textContent = txt;
+      });
+      chips.ru.classList.toggle('active', l==='ru');
+      chips.kz.classList.toggle('active', l==='kz');
+    }
+    chips.ru.addEventListener('click', ()=>applyLang('ru'));
+    chips.kz.addEventListener('click', ()=>applyLang('kz'));
+
+    // Обложка: открыть
+    const cover = document.getElementById('cover');
+    const audio = document.getElementById('bgm');
+    const musicToggle = document.getElementById('musicToggle');
+    const musicStatus = document.getElementById('musicStatus');
+    document.getElementById('openBtn').addEventListener('click', ()=>{
+      cover.classList.add('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      try{ audio.play(); musicToggle.textContent='⏸'; musicStatus.textContent = (lang==='kz'?T.kz['music-on']:T.ru['music-on']); }catch(e){}
+    });
+
+    // Появление секций при прокрутке
+    const observer = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('show'); observer.unobserve(e.target); } });
+    },{ threshold:.16 });
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+    // Таймер (Semey / Asia/Almaty UTC+5)
+    const target = new Date('2025-10-11T17:00:00+05:00').getTime();
+    const countdownEl = document.getElementById('countdown');
+    const pad = n => String(n).padStart(2,'0');
+    function renderCountdown(ms){
+      const total = Math.max(0, ms);
+      const d = Math.floor(total/86400000);
+      const h = Math.floor((total%86400000)/3600000);
+      const m = Math.floor((total%3600000)/60000);
+      const s = Math.floor((total%60000)/1000);
+      countdownEl.innerHTML =
+        '<div class=\"time\"><div class=\"num\">'+pad(d)+'</div><div class=\"lbl\">'+(lang==='kz'?'Күн':'Дней')+'</div></div>' +
+        '<div class=\"time\"><div class=\"num\">'+pad(h)+'</div><div class=\"lbl\">'+(lang==='kz'?'Сағат':'Часов')+'</div></div>' +
+        '<div class=\"time\"><div class=\"num\">'+pad(m)+'</div><div class=\"lbl\">'+(lang==='kz'?'Минут':'Минут')+'</div></div>' +
+        '<div class=\"time\"><div class=\"num\">'+pad(s)+'</div><div class=\"lbl\">'+(lang==='kz'?'Секунд':'Секунд')+'</div></div>';
+    }
+    renderCountdown(target - Date.now());
+    setInterval(()=>renderCountdown(target - Date.now()), 1000);
+
+    // Музыка управление
+    let isPlaying = false;
+    musicToggle.addEventListener('click', async ()=>{
+      try{
+        if(!isPlaying){ await audio.play(); isPlaying=true; musicToggle.textContent='⏸'; musicStatus.textContent=(lang==='kz'?T.kz['music-on']:T.ru['music-on']); }
+        else{ audio.pause(); isPlaying=false; musicToggle.textContent='▶'; musicStatus.textContent=(lang==='kz'?T.kz['music-off']:T.ru['music-off']); }
+      }catch(err){ console.warn(err); }
+    });
+
+    // RSVP обработка (пока без реального эндпоинта)
+    const FORM_ENDPOINT = 'https://script.google.com/macros/s/PASTE_YOUR_APPS_SCRIPT_ID/exec'; // замените при подключении
+    const form = document.getElementById('rsvpForm');
+    const statusEl = document.getElementById('formStatus');
+    form.addEventListener('submit', async (e)=>{
+      e.preventDefault();
+      const data = Object.fromEntries(new FormData(form).entries());
+      const msg = `RSVP%0AИмя: ${encodeURIComponent(data.name||'')}%0AПрисутствие: ${encodeURIComponent(data.presence||'')}%0AТелефон: ${encodeURIComponent(data.phone||'')}`;
+      document.getElementById('waLink').href = `https://wa.me/77758335524?text=${msg}`;
+      if(FORM_ENDPOINT.includes('PASTE_YOUR_APPS_SCRIPT_ID')){
+        statusEl.innerHTML = lang==='kz' ? 'Эндпоинт қосылмаған. Төмендегі WhatsApp батырмасын пайдаланыңыз.' : 'Эндпоинт не подключён. Воспользуйтесь кнопкой WhatsApp ниже.';
+        form.reset();
+        return;
+      }
+      try{
+        statusEl.textContent = lang==='kz' ? 'Жіберілуде…' : 'Отправляем…';
+        const res = await fetch(FORM_ENDPOINT,{ method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(data) });
+        if(!res.ok) throw new Error('HTTP '+res.status);
+        statusEl.textContent = lang==='kz' ? 'Рахмет! Жауабыңыз қабылданды.' : 'Спасибо! Ваш ответ получен.';
+        form.reset();
+      }catch(err){
+        console.error(err);
+        statusEl.innerHTML = lang==='kz' ? 'Жіберу мүмкін болмады. Кейінірек көріңіз немесе WhatsApp-ты пайдаланыңыз.' : 'Не удалось отправить. Попробуйте позже или воспользуйтесь WhatsApp.';
+      }
+    });
+
+    // Инициализация языка
+    applyLang(lang);
+  </script>
+</body>
+</html>
+```
